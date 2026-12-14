@@ -10,7 +10,7 @@ We built it in two steps:
 1. **DINO RUN+** (`c-version/dino.c`): a console version in C to learn the game logic.
 2. **Fairy Run+** (`web/index.html`): a graphical version in HTML5 Canvas + JavaScript.
 
-![Gameplay](docs/screenshots/world1.jpg)
+![Gameplay]https://lucaslu0905.github.io/fairy-run-plus/
 
 ## Play
 
