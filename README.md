@@ -8,14 +8,14 @@ and cast magic. It has four characters, five worlds, boss levels, and a coin sho
 We built it in two steps:
 
 1. **DINO RUN+** (`c-version/dino.c`): a console version in C to learn the game logic.
-2. **Fairy Run+** (`web/index.html`): a graphical version in HTML5 Canvas + JavaScript.
+2. **Fairy Run+** (`index.html`): a graphical version in HTML5 Canvas + JavaScript.
 
-Gameplay:https://lucaslu0905.github.io/fairy-run-plus/
+## 🎮 Play online: https://lucaslu0905.github.io/fairy-run-plus/
 
 ## Play
 
-- **Web version:** download `web/index.html` and open it in any modern browser
-  (computer or phone). There is nothing to install.
+- **Web version:** open the link above, or download `index.html` and open it in any
+  modern browser (computer or phone). There is nothing to install.
 - **C version:** compile `c-version/dino.c` with gcc or Dev-C++.
   - Windows: `gcc dino.c -o dino.exe`
   - macOS / Linux: `gcc dino.c -o dino && ./dino`
@@ -44,7 +44,7 @@ On phones, on-screen buttons appear.
 ## Repository layout
 
 ```
-web/index.html            the full web game (one self-contained file)
+index.html                the full web game (one self-contained file)
 c-version/dino.c          the console version in C
 tests/run_bot_tests.js    automated bot test (Node.js + Playwright)
 dataset/bot_test_runs.csv results of 120 bot runs (see dataset/README.md)
