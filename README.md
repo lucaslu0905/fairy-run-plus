@@ -1,7 +1,7 @@
 # Fairy Run+ 🧚
 
 Final project for the Programming Design (程式設計) course, by team **妖精女王**
-(盧宥銨, 李茗淮, 張展睿, 陳奕勳).
+(盧宥銨, 李茗淮, 張展睿, 陳奕勳, 資工一).
 
 Fairy Run+ is an endless runner inspired by the Chrome dinosaur game. You can jump, duck,
 and cast magic. It has four characters, five worlds, boss levels, and a coin shop.
